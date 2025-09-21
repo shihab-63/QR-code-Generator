@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QR code Generator</title>
+    <link rel="shortcut icon" href="./assets/fevicon.png" type="image/x-icon" />
+    <!-- Linked Tailwind CSS -->
+    <link rel="stylesheet" href="./src/output.css" />
+    <!-- Google Fonts Link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="poppins-font bg-teal-50">
+    <section class="flex justify-center items-center min-h-[100vh]">
+      <div
+        class="flex flex-col gap-3 text-center md:w-[450px] shadow-xl border-1 border-gray-300 p-6 rounded-xl"
+      >
+        <h1 class="text-2xl font-bold">QR Code Generator</h1>
+        <input id="qrInput"
+          type="text"
+          placeholder="Paste your link here or type it in the field below"
+          class="border-1 bg-transparent text-[15px] focus:outline-none p-2 px-4 rounded-lg border-gray-300"
+        />
+        <button id="qrButton"
+          class="bg-green-600 text-white font-semibold py-2 px-4 rounded-lg hover:bg-green-600 cursor-pointer active:scale-95 duration-150 ease-in"
+        >
+          Click Here to Generate QR Code
+        </button>
+
+        <img class="w-[200px] mx-auto" src="" id="qrImage" alt="">
+      </div>
+    </section>
+
+    <!-- Link JavaScript -->
+    <script src="./javaScript/main.js"></script>
+  </body>
+</html>
